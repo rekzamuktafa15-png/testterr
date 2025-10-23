@@ -1,0 +1,1 @@
+module.exports = {\n  content: ['./pages/**/*.{js,jsx}', './components/**/*.{js,jsx}'],\n  theme: { extend: {} },\n  plugins: [],\n};

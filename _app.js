@@ -1,0 +1,1 @@
+import '../styles/globals.css';\nimport { SWRConfig } from 'swr';\nimport axios from 'axios';\n\nfunction fetcher(url) {\n  return axios.get(url).then(r => r.data);\n}\n\nexport default function App({ Component, pageProps }) {\n  return (\n    <SWRConfig value={{ fetcher }}>\n      <Component {...pageProps} />\n    </SWRConfig>\n  );\n}\n

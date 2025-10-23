@@ -1,0 +1,1 @@
+const jwt = require('jsonwebtoken');\nconst secret = process.env.JWT_SECRET || 'dev-secret';\nfunction sign(payload, expiresIn='7d') {\n  return jwt.sign(payload, secret, { expiresIn });\n}\nfunction verify(token) {\n  return jwt.verify(token, secret);\n}\nmodule.exports = { sign, verify };
